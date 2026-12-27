@@ -7,7 +7,7 @@ I'm passionate about technology and building practical web projects. I'm current
 - 🌱 **Currently learning:** Python, HTML/CSS, and Web Development fundamentals
 - 🛠️ **What I do:** Experimenting with AI-assisted web development, hosting, and deployment
 - 💡 **Interests:** Tech, UI/UX, and building useful digital tools
-- 📫 **How to reach me:** [your.email@example.com](mailto:your.email@example.com)
+- 📫 **How to reach me:** [thanuka2021@gmail.com](mailto:thanuka2021@gmail.com)
 
 ---
 
@@ -33,4 +33,4 @@ I'm passionate about technology and building practical web projects. I'm current
 
 ### 🌐 Connect with Me
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thanuka2021@gmail.com)
